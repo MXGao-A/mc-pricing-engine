@@ -1,0 +1,6 @@
+build/
+python/*.so
+python/*.pyd
+__pycache__/
+*.py[cod]
+.pytest_cache/
